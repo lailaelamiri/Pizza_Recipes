@@ -1,0 +1,104 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C0392B">
+
+    <!-- Decorative top circle -->
+    <View
+        android:id="@+id/topCircle"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:background="@drawable/circle_shape"
+        android:alpha="0.15"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="-80dp"
+        android:layout_marginEnd="-80dp"/>
+
+    <!-- Decorative bottom circle -->
+    <View
+        android:id="@+id/bottomCircle"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:background="@drawable/circle_shape"
+        android:alpha="0.15"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentStart="true"
+        android:layout_marginBottom="-60dp"
+        android:layout_marginStart="-60dp"/>
+
+    <!-- Central content -->
+    <LinearLayout
+        android:id="@+id/splashCenterPanel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:layout_centerInParent="true">
+
+        <ImageView
+            android:id="@+id/splashLogo"
+            android:layout_width="160dp"
+            android:layout_height="160dp"
+            android:src="@mipmap/icon"
+            android:scaleType="centerCrop"
+            android:background="@drawable/circle_shape"/>
+
+        <TextView
+            android:id="@+id/splashAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PIZZA RECIPES"
+            android:textColor="#ffffff"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.2"
+            android:layout_marginTop="24dp"/>
+
+        <TextView
+            android:id="@+id/splashTagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Crafted with fire &amp; passion"
+            android:textColor="#FFCDD2"
+            android:textSize="14sp"
+            android:letterSpacing="0.1"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+    <!-- Loading dots at bottom -->
+    <LinearLayout
+        android:id="@+id/dotsPanel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="60dp"
+        android:gravity="center">
+
+        <View
+            android:id="@+id/dot1"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="@drawable/circle_shape"
+            android:layout_marginEnd="8dp"/>
+
+        <View
+            android:id="@+id/dot2"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="@drawable/circle_shape"
+            android:layout_marginEnd="8dp"/>
+
+        <View
+            android:id="@+id/dot3"
+            android:layout_width="10dp"
+            android:layout_height="10dp"
+            android:background="@drawable/circle_shape"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
